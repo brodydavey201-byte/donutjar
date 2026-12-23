@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "donutjar",
+  "version": "${version}",
+  "name": "DonutJar",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.sam.donutjar.DonutJarClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1"
+  }
+}
